@@ -1,4 +1,4 @@
-# **Migration to SDEX Suite**
+# **Migration from edgeConnector products to SDEX Suite**
 
 ## **Introduction**
 

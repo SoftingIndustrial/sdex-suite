@@ -13,12 +13,6 @@ The product consists of a webserver for configuration, a protocol driver to conn
 
 The common configuration of the **SDEX Suite** product family is described in the [Configuration](common/configuration.md) section.
 
-# Cloud
-
-**SDEX Suite** supported cloud based edge environments:
-
-- [Azure IoT Edge](./cloud/azure.md)
-
 # Licenses
 
 The **SDEX Suite** scope of delivery includes a time-limited and functionaly unlimited demo mode.
@@ -48,10 +42,15 @@ For the license information of the open source components used by the **SDEX Sui
 
 For more information on how to proceed with the migration from **dataFEED edgeConnector Siemens**, **dataFEED edgeConnector 840D**, **dataFEED edgeConnector Modbus**, **dataFEED edgeConnector FANUC CNC**, **dataFEED edgeConnector Allen-Bradley PLC** variants to **SDEX Suite**, please see the [Migration page](migration/README.md).
 
-**📝 Note:**  The individual dataFEED edgeConnector variants (e.g., Siemens, 840D, Modbus, FANUC, and Allen-Bradley) are **deprecated** and no longer maintained. To ensure long-term support, compatibility with future updates, and access to the latest features, users are strongly encouraged to start the migration process to the unified **SDEX Suite** product as soon as possible.
+**Note:**  The individual dataFEED edgeConnector variants (e.g., Siemens, 840D, Modbus, FANUC, and Allen-Bradley) are **deprecated** and no longer maintained. To ensure long-term support, compatibility with future updates, and access to the latest features, users are strongly encouraged to start the migration process to the unified **SDEX Suite** product as soon as possible.
 
 **Important Migration Note:**
 
 If you are running **an older version** of a dataFEED edgeConnector variant and plan to migrate, please ensure that your existing configuration is first upgraded to the latest available version of that specific variant. Only after confirming that your configuration works with **the latest variant version**, you should proceed with the migration to the unified SDEX Suite.
 
 This step is necessary to avoid compatibility issues and to ensure a smooth transition of your settings.
+
+## Deployments
+The **SDEX Suite** product can used via the the SDEX Suite Gateway device. 
+
+> **NOTE:** Current edgegate devices should be upgraded to the latest version of the device. Use the steps present in the [documentation](./SDEX%20Suite%20Gateway/migration_edgeGate_to_SDEX.md) for a complete upgrade.
