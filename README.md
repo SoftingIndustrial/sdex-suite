@@ -1,6 +1,6 @@
 # **SDEX Suite** Product
 
-## Indroduction
+## Introduction
 
 The **SDEX Suite** product is a set of modules allowing to connect to controllers of different vendors.
 The product is packaged as a Docker image.
@@ -15,7 +15,7 @@ The common configuration of the **SDEX Suite** product family is described in th
 
 # Licenses
 
-The **SDEX Suite** scope of delivery includes a time-limited and functionaly unlimited demo mode.
+The **SDEX Suite** scope of delivery includes a time-limited and functionally unlimited demo mode.
 The demo mode is started immediately once the product has been started without a valid license.
 It will expire after 72 hours and the **SDEX Suite** stops working.  
 To remove the time limitation of the demo mode the **SDEX Suite** must be licensed.
@@ -51,6 +51,18 @@ If you are running **an older version** of a dataFEED edgeConnector variant and 
 This step is necessary to avoid compatibility issues and to ensure a smooth transition of your settings.
 
 ## Deployments
-The **SDEX Suite** product can used via the the SDEX Suite Gateway device. 
 
-> **NOTE:** Current edgegate devices should be upgraded to the latest version of the device. Use the steps present in the [documentation](./SDEX%20Suite%20Gateway/migration_edgeGate_to_SDEX.md) for a complete upgrade.
+The **SDEX Suite** can also be used via the **SDEX Suite Gateway** device. The required software, applications, and documentation are available on the [Softing website](https://industrial.softing.com/products/opc-opc-ua-software-platform/opc-server-middleware/sdex-suite.html?setRegion) under the **Downloads** tab, in the **Drivers & Software** and **Manuals & Documentation** sections.
+
+### Version Compatibility
+
+The following table shows the compatibility between SDEX Suite Gateway versions and adminUI versions:
+
+| SDEX Suite Gateway version | Compatible adminUI version |
+|----------------------------|----------------------------|
+| 1.00                       | 1.20.1                       |
+| 1.01                       | 1.30 (required)             |
+
+To upgrade the gateway from version 1.00 to 1.01, follow the [update documentation](./SDEX%20Suite%20Gateway/update_to_sdex_suite_gateway_1_01.md).
+
+> **NOTE:** Existing edgeGate devices should be upgraded to the latest device version. For instructions, follow the [edgeGate migration documentation](./SDEX%20Suite%20Gateway/migration_edgeGate_to_SDEX.md).

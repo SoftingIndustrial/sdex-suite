@@ -2,7 +2,7 @@
 
 ## **Introduction**
 
-Softing´s **SDEX Suite** is a containerized connectivity module that adds OPC UA Server and MQTT (Publisher/Subscriber) functionality. It provides seamless integration for PLCs and CNCs, supporting up to 20 devices across a wide range of controllers, including Siemens, Allen-Bradley, Modbus TCP, FANUC CNC, and Sinumerik 840D.
+Softing's **SDEX Suite** is a containerized connectivity module that adds OPC UA Server and MQTT (Publisher/Subscriber) functionality. It provides seamless integration for PLCs and CNCs, supporting up to 20 devices across a wide range of controllers, including Siemens, Allen-Bradley, Modbus TCP, FANUC CNC, and Sinumerik 840D.
 
 To simplify the transition, existing configurations from earlier dataFEED edgeConnector variants can be migrated to the unified SDEX Suite product. The migration process can be carried out in two ways:
 

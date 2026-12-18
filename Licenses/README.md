@@ -1,7 +1,7 @@
 # Licenses
 The **SDEX Suite** application uses a floating license mechanism communicating with a standalone licensing server application used to serve licenses to one or more application instances.  The licenses used by the License Server are called **edgeConnection**.
 
-Each license that has been checked out (borrowed) from the licensing server, is used by the SDEX Suite application as connection counts and allows the application to connect to one PLC or CNC controller, regardless of the number of variables that the controller has. 
+Each license that has been checked out (borrowed) from the licensing server, is used by the SDEX Suite application as connection count and allows the application to connect to one PLC or CNC controller, regardless of the number of variables that the controller has. 
 
 The **SDEX Suite** module's scope of delivery includes a time-limited demo mode. The demo mode comes with 20 connections which can be used for up to 72 hours. After 72 hours the **SDEX Suite** runtime will be stopped.
 
@@ -37,13 +37,13 @@ individual Softing licenses provided by the connected floating license servers.
 
 | Product | Server | Version | Expires | Order ID | Options | Total | Used |
 | :------ | :----- | :------ | :------ | :------- | :---- | :--- | :--- |
-| Product name of the license | Floating license server address | Licensed product version | Date when the license will become invalid | Order-ID of the product | Description of the license type | Total number of licenses of this type | Number of license of this type currently in use |
+| Product name of the license | Floating license server address | Licensed product version | Date when the license will become invalid | Order-ID of the product | Description of the license type | Total number of licenses of this type | Number of licenses of this type currently in use |
 
 #### Application License Details
 
 In addition to the general license status presented in the [status bar](#status)
 the ***Application License Details*** table provides a detailed overview of the
-licensed feature and the amount of total and available connections for each
+licensed feature and the total number of and available connections for each
 licensed feature.
 
 | Type | Total | Available |
